@@ -5,3 +5,4 @@ strands-agents-tools
 fredapi
 python-dotenv
 newsapi-python
+datadog-lambda
